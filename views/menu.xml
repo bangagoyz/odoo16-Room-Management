@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <menuitem id="menu_rooms_root"
+          name="Room"
+          sequence="10"/>
+
+    <menuitem id="menu_rooms_operations"
+          name="Operations"
+          parent="menu_rooms_root"
+          sequence="10"/>
+
+    <menuitem id="menu_rooms"
+          name="Rooms"
+          parent="menu_rooms_operations"
+          sequence="10"/>
+
+    <menuitem id="menu_rooms2"
+          name="Bookings"
+          parent="menu_rooms_operations"
+          sequence="10"/>
+
+</odoo>
+
